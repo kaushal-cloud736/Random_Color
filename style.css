@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh; /* full screen height */
+    display: flex;
+    justify-content: center; /*horizontal center*/
+    align-items: center;     /*vertical center */
+    flex-direction: column; /*stack items vertically */
+    font-family: Arial, sans-serif;
+  }
+
+  h3, button {
+    margin: 10px;
+  }
+
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  div {
+    border: 1px solid black;
+    padding: 100px 100px;
+    font-weight: bold;
+    font-size: 18px;
+  }
